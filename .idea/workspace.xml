@@ -5,7 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0ff208cf-46c3-4bab-8d48-fc627ce78003" name="Changes" comment="1">
+      <change afterPath="$PROJECT_DIR$/01_Varient.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/02_Print.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/03_Input.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/04_Transform.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/05_Calculate.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Class_001.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -22,81 +29,81 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "gggdddrink"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;gggdddrink&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/gggdddrink/PythonProject.git",
-    "accountId": "9bd066e3-b689-492a-86ee-cbe482c080cc"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/gggdddrink/PythonProject.git&quot;,
+    &quot;accountId&quot;: &quot;9bd066e3-b689-492a-86ee-cbe482c080cc&quot;
   }
-}]]></component>
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0000000339840571" />
-      <entry key="S60" value="1.000184347652638" />
-      <entry key="M2" value="1.013577468565159" />
-      <entry key="M5" value="1.1791131708904026" />
-      <entry key="M10" value="1.4232176400983336" />
-      <entry key="M15" value="1.563692825718198" />
-      <entry key="M30" value="1.7507947960116652" />
-      <entry key="H1" value="1.8664841579692415" />
-      <entry key="H2" value="1.9308513081954826" />
-      <entry key="H4" value="1.9648063578747201" />
-      <entry key="D1" value="1.9940464823092687" />
-      <entry key="W1" value="1.999147319377145" />
+      <entry key="MS100" value="1.0000000000316283" />
+      <entry key="MS500" value="1.0079489319951798" />
+      <entry key="S2" value="1.3474493220943167" />
+      <entry key="S5" value="1.969988652084402" />
+      <entry key="S10" value="2.5674226454415274" />
+      <entry key="S30" value="3.3685254385773598" />
+      <entry key="S60" value="3.9157244177463957" />
+      <entry key="M2" value="6.464893420687761" />
+      <entry key="M5" value="19.041576594694682" />
+      <entry key="M10" value="37.08570198731343" />
+      <entry key="M15" value="51.57393573434229" />
+      <entry key="M30" value="82.7855011721872" />
+      <entry key="H1" value="115.51298411624238" />
+      <entry key="H2" value="141.35800585435743" />
+      <entry key="H4" value="158.02199558307353" />
+      <entry key="D1" value="174.40748504297517" />
+      <entry key="W1" value="177.47986552542375" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS500" value="1.7899839200364483E-112" />
+      <entry key="S2" value="1.1566774860123912E-28" />
+      <entry key="S5" value="6.687825193423251E-12" />
+      <entry key="S10" value="2.58609920851534E-6" />
+      <entry key="S30" value="0.014008352963567313" />
+      <entry key="S60" value="0.14425389815080164" />
+      <entry key="M2" value="0.7635168205566109" />
+      <entry key="M5" value="3.657873392215052" />
+      <entry key="M10" value="7.49431820301812" />
+      <entry key="M15" value="10.092335590396235" />
+      <entry key="M30" value="14.454094457581244" />
+      <entry key="H1" value="17.92903000406218" />
+      <entry key="H2" value="20.210924871863952" />
+      <entry key="H4" value="21.533410218735515" />
+      <entry key="D1" value="22.74471448799031" />
+      <entry key="W1" value="22.963252936941196" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.615038513875058E-6" />
-      <entry key="MS500" value="0.06944429554094333" />
-      <entry key="S2" value="0.5133447728599995" />
-      <entry key="S5" value="0.765885165416703" />
-      <entry key="S10" value="0.8751486533250812" />
-      <entry key="S30" value="0.9565197867736344" />
-      <entry key="S60" value="0.9782025685228867" />
-      <entry key="M2" value="1.0025234177786857" />
-      <entry key="M5" value="1.174666479754032" />
-      <entry key="M10" value="1.4209842158507233" />
-      <entry key="M15" value="1.5622004068535649" />
-      <entry key="M30" value="1.7500463669597888" />
-      <entry key="H1" value="1.8661092734208666" />
-      <entry key="H2" value="1.9306636814580789" />
-      <entry key="H4" value="1.9647124960874385" />
-      <entry key="D1" value="1.9940308317486786" />
-      <entry key="W1" value="1.9991450834103448" />
+      <entry key="MS100" value="0.9659363289289385" />
+      <entry key="MS500" value="0.9983750954870916" />
+      <entry key="S2" value="1.3166527551808818" />
+      <entry key="S5" value="1.9444335195998286" />
+      <entry key="S10" value="2.551006173623079" />
+      <entry key="S30" value="3.3756754540989617" />
+      <entry key="S60" value="4.0527947286177035" />
+      <entry key="M2" value="7.209368406390562" />
+      <entry key="M5" value="22.659309288261532" />
+      <entry key="M10" value="44.53860792742178" />
+      <entry key="M15" value="61.62882140145194" />
+      <entry key="M30" value="97.21167654908551" />
+      <entry key="H1" value="133.42374390252704" />
+      <entry key="H2" value="161.55819291279457" />
+      <entry key="H4" value="179.54953628559267" />
+      <entry key="D1" value="197.15114087307632" />
+      <entry key="W1" value="200.44296509459585" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 3,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3N8uOWRZuQsxG8ancEXVMvYGfjr" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
@@ -108,20 +115,36 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.02_Print.executor": "Run",
+    "Python.03_Input.executor": "Run",
+    "Python.04_Transform.executor": "Run",
+    "Python.Class_001.executor": "Run",
+    "Python.Print.executor": "Run",
+    "Python.Varient (1).executor": "Run",
+    "Python.Varient.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/kun'kun/Desktop/PythonProject",
     "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyAllInterpretersConfigurable"
   }
 }]]></component>
-  <component name="RunManager">
-    <configuration name="Class_001" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\kun'kun\Desktop\PythonProject" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.04_Transform">
+    <configuration name="01_Varient" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PythonProject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -137,7 +160,107 @@
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
       <option name="RUN_AS_SCRIPT" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Class_001.py" />
+      <option name="SCRIPT_NAME" value="C:\Users\kun'kun\Desktop\PythonProject\01_Varient.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="01_Varient" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PythonProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="C:\Users\kun'kun\Desktop\PythonProject\01_Varient.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="02_Print" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PythonProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="C:\Users\kun'kun\Desktop\PythonProject\02_Print.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="03_Input" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PythonProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/03_Input.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="04_Transform" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PythonProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/04_Transform.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -148,7 +271,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.Class_001" />
+        <item itemvalue="Python.04_Transform" />
+        <item itemvalue="Python.03_Input" />
+        <item itemvalue="Python.02_Print" />
+        <item itemvalue="Python.01_Varient" />
+        <item itemvalue="Python.01_Varient" />
       </list>
     </recent_temporary>
   </component>
@@ -166,7 +293,11 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1796640984076</updated>
-      <workItem from="1796640985099" duration="650000" />
+      <workItem from="1796640985099" duration="1030000" />
+      <workItem from="1796698666738" duration="2701000" />
+      <workItem from="1796725989004" duration="240000" />
+      <workItem from="1796726255200" duration="4221000" />
+      <workItem from="1796800624438" duration="5588000" />
     </task>
     <task id="LOCAL-00001" summary="1">
       <option name="closed" value="true" />
@@ -176,7 +307,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796641191625</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="1">
+      <option name="closed" value="true" />
+      <created>1796641898630</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796641898630</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -186,15 +325,12 @@
     <MESSAGE value="1" />
     <option name="LAST_COMMIT_MESSAGE" value="1" />
   </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
-          <url>file://$PROJECT_DIR$/main.py</url>
-          <line>8</line>
-          <option name="timeStamp" value="1" />
-        </line-breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/PythonProject$Print.coverage" NAME="02_Print Coverage Results" MODIFIED="1796808820621" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PythonProject$04_Transform.coverage" NAME="04_Transform Coverage Results" MODIFIED="1796809656613" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PythonProject$03_Input.coverage" NAME="03_Input Coverage Results" MODIFIED="1796809262286" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PythonProject$Varient.coverage" NAME="Varient Coverage Results" MODIFIED="1796727328753" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PythonProject$Varient__1_.coverage" NAME="Varient (1) Coverage Results" MODIFIED="1796807373466" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PythonProject$Class_001.coverage" NAME="Class_001 Coverage Results" MODIFIED="1796641887715" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
