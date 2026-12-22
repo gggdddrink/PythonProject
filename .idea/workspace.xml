@@ -5,15 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0ff208cf-46c3-4bab-8d48-fc627ce78003" name="Changes" comment="1">
-      <change afterPath="$PROJECT_DIR$/11_String.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/12_List.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/13_Synthesize.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/14_tuple.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/15_Directory.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/16_Collection.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/17_CommeMed.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/18_Comprehension.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/19_Function.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/20_Quote.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/21_Synthesize.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/10_Index.py" beforeDir="false" afterPath="$PROJECT_DIR$/10_Index.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,64 +38,70 @@
     &quot;accountId&quot;: &quot;9bd066e3-b689-492a-86ee-cbe482c080cc&quot;
   }
 }</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/20_Quote.py" root0="FORCE_HIGHLIGHTING" />
+  </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="9.390545999888856E-11" />
-      <entry key="MS500" value="0.00987502421769084" />
-      <entry key="S2" value="0.3170574111814189" />
-      <entry key="S5" value="0.7103784903660759" />
-      <entry key="S10" value="1.07745593640429" />
-      <entry key="S30" value="1.8345653473350882" />
-      <entry key="S60" value="3.328803688226472" />
-      <entry key="M2" value="6.90857163290037" />
-      <entry key="M5" value="17.582391603753152" />
-      <entry key="M10" value="36.85075913996685" />
-      <entry key="M15" value="57.555470516323226" />
-      <entry key="M30" value="118.70719489733652" />
-      <entry key="H1" value="232.85268360916757" />
-      <entry key="H2" value="424.26783701030695" />
-      <entry key="H4" value="669.8533988282167" />
-      <entry key="D1" value="1120.7089671692652" />
-      <entry key="W1" value="1242.8036231838478" />
+      <entry key="MS100" value="4.174399189990004E-6" />
+      <entry key="MS500" value="0.0839690009004139" />
+      <entry key="S2" value="0.5522425484664545" />
+      <entry key="S5" value="0.9921244731231716" />
+      <entry key="S10" value="1.5530776092430258" />
+      <entry key="S30" value="2.8463962786606207" />
+      <entry key="S60" value="3.7198159545852185" />
+      <entry key="M2" value="5.670416076092658" />
+      <entry key="M5" value="15.170462406271787" />
+      <entry key="M10" value="27.860106255288485" />
+      <entry key="M15" value="37.87077814256162" />
+      <entry key="M30" value="72.16653933834843" />
+      <entry key="H1" value="163.2084420023211" />
+      <entry key="H2" value="365.1356587430659" />
+      <entry key="H4" value="717.173033365296" />
+      <entry key="D1" value="1665.459242602638" />
+      <entry key="W1" value="1990.7499032494788" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000802299264364" />
-      <entry key="S5" value="1.0230004394999426" />
-      <entry key="S10" value="1.1519476911740711" />
-      <entry key="S30" value="1.6000912904226468" />
-      <entry key="S60" value="2.030031668069179" />
-      <entry key="M2" value="2.764748224130969" />
-      <entry key="M5" value="5.222076751968333" />
-      <entry key="M10" value="9.785112852483643" />
-      <entry key="M15" value="14.059115197776665" />
-      <entry key="M30" value="24.156860567949344" />
-      <entry key="H1" value="40.08883832426784" />
-      <entry key="H2" value="68.19799839876093" />
-      <entry key="H4" value="107.34522409701515" />
-      <entry key="D1" value="182.59429293428022" />
-      <entry key="W1" value="203.24130629448473" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000000000038" />
+      <entry key="S10" value="1.000000061963766" />
+      <entry key="S30" value="1.0039796265688883" />
+      <entry key="S60" value="1.0696457001970854" />
+      <entry key="M2" value="1.3725586771649674" />
+      <entry key="M5" value="2.3528200365140886" />
+      <entry key="M10" value="3.5316769276934843" />
+      <entry key="M15" value="4.845240358504281" />
+      <entry key="M30" value="10.617520278304974" />
+      <entry key="H1" value="25.09269860375587" />
+      <entry key="H2" value="55.107086010288626" />
+      <entry key="H4" value="107.82087983044548" />
+      <entry key="D1" value="255.99504500215116" />
+      <entry key="W1" value="308.0043653822997" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="4.998844214729915E-6" />
-      <entry key="MS500" value="0.09684394427488403" />
-      <entry key="S2" value="0.8596215335876509" />
-      <entry key="S5" value="1.511562084066496" />
-      <entry key="S10" value="2.0980525870232003" />
-      <entry key="S30" value="3.373794842799029" />
-      <entry key="S60" value="5.319313342000885" />
-      <entry key="M2" value="9.638753076809758" />
-      <entry key="M5" value="22.766748208063714" />
-      <entry key="M10" value="46.59706766395449" />
-      <entry key="M15" value="71.57617252084833" />
-      <entry key="M30" value="142.82784698880533" />
-      <entry key="H1" value="272.9071456687182" />
-      <entry key="H2" value="492.4343556890785" />
-      <entry key="H4" value="777.1735619929542" />
-      <entry key="D1" value="1303.2962221788594" />
-      <entry key="W1" value="1446.0438134934798" />
+      <entry key="MS100" value="4.6187535834092105E-6" />
+      <entry key="MS500" value="0.12800780513873664" />
+      <entry key="S2" value="1.005881128708209" />
+      <entry key="S5" value="1.7026493947845052" />
+      <entry key="S10" value="2.3784109724903177" />
+      <entry key="S30" value="3.7766959197312353" />
+      <entry key="S60" value="4.747730843147796" />
+      <entry key="M2" value="7.014519831562954" />
+      <entry key="M5" value="17.495158440371622" />
+      <entry key="M10" value="31.365985402240927" />
+      <entry key="M15" value="42.69263248651326" />
+      <entry key="M30" value="82.76229877182833" />
+      <entry key="H1" value="188.27779145325212" />
+      <entry key="H2" value="420.21713980329514" />
+      <entry key="H4" value="824.968490240001" />
+      <entry key="D1" value="1921.4442127982857" />
+      <entry key="W1" value="2298.752540385565" />
     </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 3,
@@ -133,6 +135,10 @@
     &quot;Python.15_Directory.executor&quot;: &quot;Run&quot;,
     &quot;Python.16_Collection.executor&quot;: &quot;Run&quot;,
     &quot;Python.17_CommeMed.executor&quot;: &quot;Run&quot;,
+    &quot;Python.18_Comprehension.executor&quot;: &quot;Run&quot;,
+    &quot;Python.19_Function.executor&quot;: &quot;Run&quot;,
+    &quot;Python.20_Quote.executor&quot;: &quot;Run&quot;,
+    &quot;Python.21_Synthesize.executor&quot;: &quot;Run&quot;,
     &quot;Python.Class_001.executor&quot;: &quot;Run&quot;,
     &quot;Python.Print.executor&quot;: &quot;Run&quot;,
     &quot;Python.Varient (1).executor&quot;: &quot;Run&quot;,
@@ -150,6 +156,7 @@
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
     &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;aDefault&quot;,
     &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyAllInterpretersConfigurable&quot;
   }
 }</component>
@@ -158,107 +165,7 @@
       <recent name="C:\Users\kun'kun\Desktop\PythonProject" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.17_CommeMed">
-    <configuration name="13_Synthesize" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="PythonProject" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/13_Synthesize.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration name="14_tuple" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="PythonProject" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/14_tuple.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration name="15_Directory" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="PythonProject" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/15_Directory.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration name="16_Collection" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="PythonProject" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/16_Collection.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
+  <component name="RunManager" selected="Python.19_Function">
     <configuration name="17_CommeMed" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PythonProject" />
       <option name="ENV_FILES" value="" />
@@ -284,13 +191,113 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
+    <configuration name="18_Comprehension" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PythonProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/18_Comprehension.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="19_Function" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PythonProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/19_Function.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="20_Quote" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PythonProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/20_Quote.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="21_Synthesize" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PythonProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/21_Synthesize.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.19_Function" />
+        <item itemvalue="Python.21_Synthesize" />
+        <item itemvalue="Python.20_Quote" />
+        <item itemvalue="Python.18_Comprehension" />
         <item itemvalue="Python.17_CommeMed" />
-        <item itemvalue="Python.16_Collection" />
-        <item itemvalue="Python.15_Directory" />
-        <item itemvalue="Python.14_tuple" />
-        <item itemvalue="Python.13_Synthesize" />
       </list>
     </recent_temporary>
   </component>
@@ -322,7 +329,14 @@
       <workItem from="1797131119218" duration="3524000" />
       <workItem from="1797247370734" duration="1640000" />
       <workItem from="1797249019724" duration="1230000" />
-      <workItem from="1797342431495" duration="2087000" />
+      <workItem from="1797342431495" duration="2722000" />
+      <workItem from="1797417979398" duration="4209000" />
+      <workItem from="1797504730815" duration="3098000" />
+      <workItem from="1797590063902" duration="5410000" />
+      <workItem from="1797648331608" duration="3710000" />
+      <workItem from="1797733163163" duration="4157000" />
+      <workItem from="1797851219986" duration="4504000" />
+      <workItem from="1797929658110" duration="2695000" />
     </task>
     <task id="LOCAL-00001" summary="1">
       <option name="closed" value="true" />
@@ -356,7 +370,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796982147667</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="1">
+      <option name="closed" value="true" />
+      <created>1797344571379</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1797344571379</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -379,24 +401,28 @@
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/PythonProject$13_Synthesize.coverage" NAME="13_Synthesize Coverage Results" MODIFIED="1797048386049" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/PythonProject$06_Condition.coverage" NAME="06_Condition Coverage Results" MODIFIED="1796815586198" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/PythonProject$Print.coverage" NAME="02_Print Coverage Results" MODIFIED="1796808820621" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PythonProject$06_Condition.coverage" NAME="06_Condition Coverage Results" MODIFIED="1796815586198" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/PythonProject$10_Index.coverage" NAME="10_Index Coverage Results" MODIFIED="1796982469474" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/PythonProject$03_Input.coverage" NAME="03_Input Coverage Results" MODIFIED="1796809262286" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/PythonProject$12_List__1_.coverage" NAME="12_List (1) Coverage Results" MODIFIED="1796989405540" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PythonProject$18_Comprehension.coverage" NAME="18_Comprehension Coverage Results" MODIFIED="1797505851849" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/PythonProject$05_Calculate.coverage" NAME="05_Calculate Coverage Results" MODIFIED="1796812242854" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/PythonProject$07_Synthesize.coverage" NAME="07_Synthesize Coverage Results" MODIFIED="1796895962719" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/PythonProject$17_CommeMed.coverage" NAME="17_CommeMed Coverage Results" MODIFIED="1797344506312" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/PythonProject$12_List.coverage" NAME="12_List Coverage Results" MODIFIED="1796989122553" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/.venv" />
     <SUITE FILE_PATH="coverage/PythonProject$04_Transform.coverage" NAME="04_Transform Coverage Results" MODIFIED="1796810126478" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/PythonProject$08_Loop.coverage" NAME="08_Loop Coverage Results" MODIFIED="1796901178131" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/PythonProject$Varient.coverage" NAME="Varient Coverage Results" MODIFIED="1796727328753" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/PythonProject$09_For.coverage" NAME="09_For Coverage Results" MODIFIED="1796981393067" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/PythonProject$15_Directory.coverage" NAME="15_Directory Coverage Results" MODIFIED="1797133743997" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/PythonProject$11_String.coverage" NAME="11_String Coverage Results" MODIFIED="1796984917997" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/PythonProject$Varient__1_.coverage" NAME="Varient (1) Coverage Results" MODIFIED="1796807373466" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/PythonProject$16_Collection.coverage" NAME="16_Collection Coverage Results" MODIFIED="1797248548972" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/PythonProject$Class_001.coverage" NAME="Class_001 Coverage Results" MODIFIED="1796641887715" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PythonProject$03_Input.coverage" NAME="03_Input Coverage Results" MODIFIED="1796809262286" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PythonProject$12_List__1_.coverage" NAME="12_List (1) Coverage Results" MODIFIED="1796989405540" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PythonProject$17_CommeMed.coverage" NAME="17_CommeMed Coverage Results" MODIFIED="1797419202810" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PythonProject$20_Quote.coverage" NAME="20_Quote Coverage Results" MODIFIED="1797651669460" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PythonProject$08_Loop.coverage" NAME="08_Loop Coverage Results" MODIFIED="1796901178131" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PythonProject$15_Directory.coverage" NAME="15_Directory Coverage Results" MODIFIED="1797133743997" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PythonProject$11_String.coverage" NAME="11_String Coverage Results" MODIFIED="1796984917997" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PythonProject$19_Function.coverage" NAME="19_Function Coverage Results" MODIFIED="1797932312545" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/PythonProject$14_tuple.coverage" NAME="14_tuple Coverage Results" MODIFIED="1797049498819" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PythonProject$21_Synthesize.coverage" NAME="21_Synthesize Coverage Results" MODIFIED="1797932041387" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
